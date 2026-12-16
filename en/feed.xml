@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>History &amp; Literacy · TVCN</title>
+  <link href="https://context.tvcn.org/en/"/>
+  <link rel="self" type="application/atom+xml" href="https://context.tvcn.org/en/feed.xml"/>
+  <updated>2026-11-28T00:00:00Z</updated>
+  <id>https://context.tvcn.org/en/</id>
+  <author><name>TVCN</name></author>
+  <entry>
+    <title>Case breakdown: 4 releases and archive handoff for a community oral-history short</title>
+    <link href="https://context.tvcn.org/en/article/case-community-oral-history/"/>
+    <id>https://context.tvcn.org/en/article/case-community-oral-history/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Teaching composite: a two-day oral-history short with three community elders, covering four releases and handing footage, subtitles and archive numbers to a library.</summary>
+  </entry>
+  <entry>
+    <title>Case breakdown: budget and rights ledger for a crowdfunded documentary short</title>
+    <link href="https://context.tvcn.org/en/article/case-crowdfunded-doc/"/>
+    <id>https://context.tvcn.org/en/article/case-crowdfunded-doc/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Teaching composite: an 8-minute documentary short on a CNY 100,000 crowdfunding budget, listing five expense lines and four rights categories and checking the contingency share.</summary>
+  </entry>
+  <entry>
+    <title>Case breakdown: a 3-source verification flow for a 60-second news short</title>
+    <link href="https://context.tvcn.org/en/article/case-news-verify-video/"/>
+    <id>https://context.tvcn.org/en/article/case-news-verify-video/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Teaching composite: how a 60-second news short runs 3-source cross-checks and 2 time-place comparisons in 90 minutes, and cuts unverified footage.</summary>
+  </entry>
+  <entry>
+    <title>AI-generated shots in ads: a three-check label and rights trail</title>
+    <link href="https://context.tvcn.org/en/article/context-ai-label-workflow/"/>
+    <id>https://context.tvcn.org/en/article/context-ai-label-workflow/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Using AI-generated shots in advertising requires three pre-launch checks: on-screen synthetic disclosure, training and style-source rights, and platform AI label fields, with one asset note and prompt log kept per export.</summary>
+  </entry>
+  <entry>
+    <title>Project archive retention: how long to keep originals, projects and masters</title>
+    <link href="https://context.tvcn.org/en/article/context-archive-retention/"/>
+    <id>https://context.tvcn.org/en/article/context-archive-retention/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Set archive retention by purpose: masters and rights files follow the contract term, project files three years, raw footage per client agreement or one year; confirm deletion or extension 30 days before expiry instead of keeping forever.</summary>
+  </entry>
+  <entry>
+    <title>Revision clauses: writing two rounds of edits so scope stays clear</title>
+    <link href="https://context.tvcn.org/en/article/context-contract-revisions/"/>
+    <id>https://context.tvcn.org/en/article/context-contract-revisions/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Revision disputes usually come from unwritten scope: the contract should define two revision rounds, consolidate each round into one feedback sheet, price extra work hourly or per round, and set a silent-approval deadline.</summary>
+  </entry>
+  <entry>
+    <title>Crowdfunding film rewards and rights: whether backers get a copy or a credit</title>
+    <link href="https://context.tvcn.org/en/article/context-crowdfunding-rights/"/>
+    <id>https://context.tvcn.org/en/article/context-crowdfunding-rights/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Crowdfunding rewards should name three categories: a digital viewing link, an end-credit mention or credit and physical merchandise; copyright stays with the producers and backers do not automatically get commercial rights or revenue share.</summary>
+  </entry>
+  <entry>
+    <title>Personal data in footage: masking plates, door numbers and screens</title>
+    <link href="https://context.tvcn.org/en/article/context-data-privacy-footage/"/>
+    <id>https://context.tvcn.org/en/article/context-data-privacy-footage/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Minimise personal data in public cuts: plates, door numbers, access screens and bystander faces are masked or kept out of frame by default, with a documented reason and retention term if one must stay.</summary>
+  </entry>
+  <entry>
+    <title>Fact-checking news video: four time and source anchors before publishing</title>
+    <link href="https://context.tvcn.org/en/article/context-fact-check-video/"/>
+    <id>https://context.tvcn.org/en/article/context-fact-check-video/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Before publishing news video, check four anchors: when the footage was shot, where, who is identified and the original source, with one traceable link or original file for each rather than a reposted screenshot.</summary>
+  </entry>
+  <entry>
+    <title>Commercial font licensing: the cost of the wrong title font</title>
+    <link href="https://context.tvcn.org/en/article/context-font-license-video/"/>
+    <id>https://context.tvcn.org/en/article/context-font-license-video/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Before using a commercial font in titles, check four licence dimensions: licensee, platforms, term and embedding; a free personal licence does not cover commercial video, so switch to an open commercial-use font when unsure.</summary>
+  </entry>
+  <entry>
+    <title>Influencer disclosure: three ad labels for short video</title>
+    <link href="https://context.tvcn.org/en/article/context-influencer-disclosure/"/>
+    <id>https://context.tvcn.org/en/article/context-influencer-disclosure/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Sponsored short video must make the commercial relationship obvious at a glance: use at least two of three signals, spoken disclosure, on-screen label or platform ad tag, placed at the start or throughout, never buried at the end of the caption.</summary>
+  </entry>
+  <entry>
+    <title>Production gear insurance: three common exclusions and how to avoid them</title>
+    <link href="https://context.tvcn.org/en/article/context-insurance-coverage/"/>
+    <id>https://context.tvcn.org/en/article/context-insurance-coverage/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Gear insurance does not cover everything: theft from unattended kit, water damage from misuse and loss outside the covered territory are common exclusions, so check the schedule, add anti-theft steps and keep usage records.</summary>
+  </entry>
+  <entry>
+    <title>Street shooting and location permits: three site types and their written consent level</title>
+    <link href="https://context.tvcn.org/en/article/context-location-permit-guerilla/"/>
+    <id>https://context.tvcn.org/en/article/context-location-permit-guerilla/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Street shooting is not a free pass: public streets, commercial premises and private homes need notice, location release or written owner consent respectively, while drones and road closures need separate authority approval.</summary>
+  </entry>
+  <entry>
+    <title>Minors on camera: five fields every guardian consent needs</title>
+    <link href="https://context.tvcn.org/en/article/context-model-release-minor/"/>
+    <id>https://context.tvcn.org/en/article/context-model-release-minor/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>For a minor on camera, the guardian consent must state five fields: what is filmed, how it is used, territory, term and how consent is withdrawn, plus guardian identity and signature date, or do not roll.</summary>
+  </entry>
+  <entry>
+    <title>Music buyouts and sync rights: telling three licence scopes apart</title>
+    <link href="https://context.tvcn.org/en/article/context-music-sync-buyout/"/>
+    <id>https://context.tvcn.org/en/article/context-music-sync-buyout/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Music licensing has three layers: the recording, the composition and the sync right; a buyout usually covers only one layer, while media, edits, territory and term still need to be written into the contract.</summary>
+  </entry>
+  <entry>
+    <title>Trademarks in frame: three treatments that stay lawful and honest</title>
+    <link href="https://context.tvcn.org/en/article/context-trademark-background/"/>
+    <id>https://context.tvcn.org/en/article/context-trademark-background/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Background trademarks have three treatments: move the camera to avoid unrelated brands, keep must-show marks unaltered and never disparage them, and blur or get written permission when an ad might imply endorsement; do not casually paint logos out.</summary>
+  </entry>
+  <entry>
+    <title>AI compliance: labelling, deepfakes, data</title>
+    <link href="https://context.tvcn.org/en/article/deep-ai-regulation/"/>
+    <id>https://context.tvcn.org/en/article/deep-ai-regulation/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>AI compliance is not one disclaimer; labelling, deepfakes and data provenance must pass together.</summary>
+  </entry>
+  <entry>
+    <title>Archive Ethics: Restoration, Alteration, Credit</title>
+    <link href="https://context.tvcn.org/en/article/deep-archive-ethics/"/>
+    <id>https://context.tvcn.org/en/article/deep-archive-ethics/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Archives are not neutral material. Restoration, alteration and credit all rewrite history; keep the original, the scope and the permission record.</summary>
+  </entry>
+  <entry>
+    <title>Copyright chain: copyright, contract, music</title>
+    <link href="https://context.tvcn.org/en/article/deep-copyright-chain/"/>
+    <id>https://context.tvcn.org/en/article/deep-copyright-chain/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Copyright is not a line saying cleared; copyright, contract and music licence must match use, term and territory.</summary>
+  </entry>
+  <entry>
+    <title>Image history: 1839, 1895, photography</title>
+    <link href="https://context.tvcn.org/en/article/deep-image-history/"/>
+    <id>https://context.tvcn.org/en/article/deep-image-history/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Image history is not a year list; 1839, 1895 and photography together show how recording became narrative.</summary>
+  </entry>
+  <entry>
+    <title>Media literacy: literacy, sources, algorithms</title>
+    <link href="https://context.tvcn.org/en/article/deep-media-literacy/"/>
+    <id>https://context.tvcn.org/en/article/deep-media-literacy/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Media literacy is not do not trust the internet; sources, algorithms and emotional triggers become checks.</summary>
+  </entry>
+  <entry>
+    <title>Platform History: From Channels to Feeds</title>
+    <link href="https://context.tvcn.org/en/article/deep-platform-history/"/>
+    <id>https://context.tvcn.org/en/article/deep-platform-history/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Platforms are not neutral containers. From channels to feeds, the entry, attention and duration changed, and so did the grammar of images.</summary>
+  </entry>
+  <entry>
+    <title>News short-form evolution: from cinema newsreels to vertical briefs</title>
+    <link href="https://context.tvcn.org/en/article/history-newsreel/"/>
+    <id>https://context.tvcn.org/en/article/history-newsreel/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Three stages of news short form, cinema newsreel, TV news package and mobile vertical brief, comparing changes in length, sound and verification.</summary>
+  </entry>
+  <entry>
+    <title>Subtitle technology evolution: from cinema titles to automatic captions</title>
+    <link href="https://context.tvcn.org/en/article/history-subtitle-culture/"/>
+    <id>https://context.tvcn.org/en/article/history-subtitle-culture/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Three stages of subtitles, cinema hand-lettered titles, TV closed captions and online automatic captions, comparing cost, readability and who proofreads.</summary>
+  </entry>
+  <entry>
+    <title>Headline and thumbnail evidence check: 3 steps to spot exaggeration</title>
+    <link href="https://context.tvcn.org/en/article/literacy-headline-test/"/>
+    <id>https://context.tvcn.org/en/article/literacy-headline-test/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>When a shocking headline or thumbnail appears, use three steps to check image source, headline promise and whether the body actually delivers the evidence.</summary>
+  </entry>
+  <entry>
+    <title>Recognizing synthetic voice: 3 clues and 1 verification step</title>
+    <link href="https://context.tvcn.org/en/article/literacy-synthetic-voice/"/>
+    <id>https://context.tvcn.org/en/article/literacy-synthetic-voice/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>When a voice sounds synthetic, read three clues in prosody, breathing and context, then run one verification through a callback or original source.</summary>
+  </entry>
+  <entry>
+    <title>10-day archive documentary learning path</title>
+    <link href="https://context.tvcn.org/en/article/path-archive-doc/"/>
+    <id>https://context.tvcn.org/en/article/path-archive-doc/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A ten-day route to a 3-minute archive documentary with one computer and public archive footage: topic, rights, narration, rough cut and delivery.</summary>
+  </entry>
+  <entry>
+    <title>7-day compliance path for a campus media project</title>
+    <link href="https://context.tvcn.org/en/article/path-media-project/"/>
+    <id>https://context.tvcn.org/en/article/path-media-project/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A seven-day route through four compliance gates for a campus media project: story verification, location and likeness releases, music rights and pre-publication review, one file per gate.</summary>
+  </entry>
+  <entry>
+    <title>Pre-release copyright and rights self-check: 12 items to clear</title>
+    <link href="https://context.tvcn.org/en/article/tool-release-check/"/>
+    <id>https://context.tvcn.org/en/article/tool-release-check/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Split pre-release checks into 12 items covering likeness, location, music, fonts, assets, subtitles and AI disclosure, each with evidence before clicking publish.</summary>
+  </entry>
+  <entry>
+    <title>AI Content Labels: Technical Marks, Platform Disclosure and Regional Law</title>
+    <link href="https://context.tvcn.org/en/article/ai-label-law/"/>
+    <id>https://context.tvcn.org/en/article/ai-label-law/</id>
+    <updated>2026-11-22T00:00:00Z</updated>
+    <summary>Check file-level technical marks, audience-visible labels and platform declarations separately; assess China mainland and EU rules independently rather than globalizing either one.</summary>
+  </entry>
+</feed>

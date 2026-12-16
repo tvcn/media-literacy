@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
+  <title>影像史与素养 · TVCN</title>
+  <link href="https://context.tvcn.org/"/>
+  <link rel="self" type="application/atom+xml" href="https://context.tvcn.org/feed.xml"/>
+  <updated>2026-11-28T00:00:00Z</updated>
+  <id>https://context.tvcn.org/</id>
+  <author><name>TVCN</name></author>
+  <entry>
+    <title>案例拆解：社区口述史短片的 4 份授权与档案交接</title>
+    <link href="https://context.tvcn.org/article/case-community-oral-history/"/>
+    <id>https://context.tvcn.org/article/case-community-oral-history/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>教学复合复盘：用 2 天拍摄 3 位社区老人的口述史短片，如何取得 4 份授权并把素材、字幕和档案编号交接给图书馆。</summary>
+  </entry>
+  <entry>
+    <title>案例拆解：众筹纪录短片的预算与授权账</title>
+    <link href="https://context.tvcn.org/article/case-crowdfunded-doc/"/>
+    <id>https://context.tvcn.org/article/case-crowdfunded-doc/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>教学复合复盘：用 10 万元众筹预算做 8 分钟纪录短片，先列 5 项支出与 4 类授权，再看应急金比例是否够。</summary>
+  </entry>
+  <entry>
+    <title>案例拆解：60 秒新闻短片的 3 信源核实流程</title>
+    <link href="https://context.tvcn.org/article/case-news-verify-video/"/>
+    <id>https://context.tvcn.org/article/case-news-verify-video/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>教学复合复盘：60 秒新闻短片如何在 90 分钟内完成 3 个信源交叉、2 次时间地点比对，并把未核实画面剪掉。</summary>
+  </entry>
+  <entry>
+    <title>AI 生成镜头进广告：3 道标识与授权核对怎么留痕</title>
+    <link href="https://context.tvcn.org/article/context-ai-label-workflow/"/>
+    <id>https://context.tvcn.org/article/context-ai-label-workflow/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>广告里用 AI 生成镜头，上线前做 3 道核对：画面是否合成标注、训练与风格来源授权、平台 AI 标识字段；每次导出留 1 份素材说明与提示词记录。</summary>
+  </entry>
+  <entry>
+    <title>项目归档保留：原始素材、工程与成片各留多久怎么定</title>
+    <link href="https://context.tvcn.org/article/context-archive-retention/"/>
+    <id>https://context.tvcn.org/article/context-archive-retention/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>归档期限按用途分 3 档：成片与授权文件随合同期、工程文件 3 年、原始素材按客户约定或 1 年；到期前 30 天确认删除或续存，不默认永久保存。</summary>
+  </entry>
+  <entry>
+    <title>改片条款：合同里 2 轮修改怎么写清不扯皮</title>
+    <link href="https://context.tvcn.org/article/context-contract-revisions/"/>
+    <id>https://context.tvcn.org/article/context-contract-revisions/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>改片争议多半来自范围没写清：合同写清 2 轮修改、每轮反馈合并为 1 份、超出按小时或按次计价，并约定确认时限与超时视为通过。</summary>
+  </entry>
+  <entry>
+    <title>众筹短片回报与版权：支持者要成片还是署名怎么约定</title>
+    <link href="https://context.tvcn.org/article/context-crowdfunding-rights/"/>
+    <id>https://context.tvcn.org/article/context-crowdfunding-rights/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>众筹短片回报写清 3 类：数字成片观看权、片尾鸣谢或署名、实体周边；版权仍归制作方，支持者不自动获得商用授权或收益分成。</summary>
+  </entry>
+  <entry>
+    <title>拍摄素材里的个人信息：车牌、门牌与屏幕怎么打码</title>
+    <link href="https://context.tvcn.org/article/context-data-privacy-footage/"/>
+    <id>https://context.tvcn.org/article/context-data-privacy-footage/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>公开成片里的个人信息按最小必要处理：车牌、门牌、门禁屏幕和旁观人脸 4 类默认打码或避开构图，确实需要保留时记录理由与期限。</summary>
+  </entry>
+  <entry>
+    <title>新闻视频事实核对：发布前 4 个时间与来源锚点</title>
+    <link href="https://context.tvcn.org/article/context-fact-check-video/"/>
+    <id>https://context.tvcn.org/article/context-fact-check-video/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>新闻视频发布前做 4 个锚点核对：画面拍摄时间、地点、人物身份与原始出处，每条都要有 1 个可追溯链接或原始文件，不靠二次转发截图。</summary>
+  </entry>
+  <entry>
+    <title>字体商用授权：片头标题用错字体怎么赔</title>
+    <link href="https://context.tvcn.org/article/context-font-license-video/"/>
+    <id>https://context.tvcn.org/article/context-font-license-video/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>片头字幕用商用字体先查授权范围：免费个人版不能用于商业视频，按“制作人/投放平台/年限/嵌入方式”4 项核对，拿不准就换开源可商用字体。</summary>
+  </entry>
+  <entry>
+    <title>品牌合作披露：短视频里 3 种广告标识怎么写</title>
+    <link href="https://context.tvcn.org/article/context-influencer-disclosure/"/>
+    <id>https://context.tvcn.org/article/context-influencer-disclosure/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>品牌合作视频必须让观众一眼看出商业关系：口播说明、画面角标或平台官方标签 3 种方式至少用 2 种，标识出现在开头或全程，不能只埋在文案末尾。</summary>
+  </entry>
+  <entry>
+    <title>拍摄器材保险：3 类常见不赔情形怎么提前避开</title>
+    <link href="https://context.tvcn.org/article/context-insurance-coverage/"/>
+    <id>https://context.tvcn.org/article/context-insurance-coverage/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>器材保险不是什么都赔：无人看管被盗、使用不当进水、超出承保地域 3 类常不赔；出工前核对承保清单、加防盗措施并保留使用记录。</summary>
+  </entry>
+  <entry>
+    <title>街拍与场地许可：3 种场地要哪一级书面同意</title>
+    <link href="https://context.tvcn.org/article/context-location-permit-guerilla/"/>
+    <id>https://context.tvcn.org/article/context-location-permit-guerilla/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>街拍不等于随意拍：公共街道、商业场所与私人住宅 3 类场地分别要口头告知、场地许可或书面产权同意，涉及无人机和封路另向主管部门申请。</summary>
+  </entry>
+  <entry>
+    <title>未成年人出镜授权：监护人同意书要写清的 5 个字段</title>
+    <link href="https://context.tvcn.org/article/context-model-release-minor/"/>
+    <id>https://context.tvcn.org/article/context-model-release-minor/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>未成年人出镜：监护人同意书必须写清拍摄内容、用途、地域、期限与撤回方式 5 个字段，并留监护人身份与签字日期，缺一项就不要开机。</summary>
+  </entry>
+  <entry>
+    <title>配乐买断与同步权：1 首曲子 3 种授权范围怎么区分</title>
+    <link href="https://context.tvcn.org/article/context-music-sync-buyout/"/>
+    <id>https://context.tvcn.org/article/context-music-sync-buyout/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>商用配乐先分清 3 层权利：录音版权、词曲版权与同步权；买断只买某一层，广告投放、改编和地域期限仍要逐项写进合同。</summary>
+  </entry>
+  <entry>
+    <title>画面里的商标与品牌：3 种处理不侵权也不失真</title>
+    <link href="https://context.tvcn.org/article/context-trademark-background/"/>
+    <id>https://context.tvcn.org/article/context-trademark-background/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>拍到背景商标有 3 种处理：无关品牌优先移机位避开、必须出现时保留原样不丑化、配合广告暗示代言则打码或取得书面许可；不要随手把标识 P 掉当没事。</summary>
+  </entry>
+  <entry>
+    <title>AI 合规：标识、深伪、数据</title>
+    <link href="https://context.tvcn.org/article/deep-ai-regulation/"/>
+    <id>https://context.tvcn.org/article/deep-ai-regulation/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>AI 合规不是加一行免责声明；标识、深伪和数据来源要一起过。</summary>
+  </entry>
+  <entry>
+    <title>档案伦理：修复、删改与署名</title>
+    <link href="https://context.tvcn.org/article/deep-archive-ethics/"/>
+    <id>https://context.tvcn.org/article/deep-archive-ethics/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>档案不是中性素材；修复、删改和署名都在改写历史，必须留下原件、范围和授权记录。</summary>
+  </entry>
+  <entry>
+    <title>版权链：版权、合同、音乐</title>
+    <link href="https://context.tvcn.org/article/deep-copyright-chain/"/>
+    <id>https://context.tvcn.org/article/deep-copyright-chain/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>版权不是一句“已授权”；版权、合同和音乐许可要能对上使用场景、期限和地域。</summary>
+  </entry>
+  <entry>
+    <title>影像史：1839、1895、摄影史</title>
+    <link href="https://context.tvcn.org/article/deep-image-history/"/>
+    <id>https://context.tvcn.org/article/deep-image-history/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>影像史不是年份表；1839、1895 和摄影史放在一起，才看得出“记录”如何变成“叙事”。</summary>
+  </entry>
+  <entry>
+    <title>媒介素养：素养、来源、算法</title>
+    <link href="https://context.tvcn.org/article/deep-media-literacy/"/>
+    <id>https://context.tvcn.org/article/deep-media-literacy/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>媒介素养不是“别信网上的”；来源、算法和情绪触发要拆成可检查的步骤。</summary>
+  </entry>
+  <entry>
+    <title>平台史：从频道到推荐流</title>
+    <link href="https://context.tvcn.org/article/deep-platform-history/"/>
+    <id>https://context.tvcn.org/article/deep-platform-history/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>平台不是中立容器；从频道到推荐流，入口、注意力和时长变了，影像语法也跟着变。</summary>
+  </entry>
+  <entry>
+    <title>新闻短片形态演变：从影院新闻片到竖屏快讯</title>
+    <link href="https://context.tvcn.org/article/history-newsreel/"/>
+    <id>https://context.tvcn.org/article/history-newsreel/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>用 3 个阶段看新闻短片形态：影院新闻片、电视新闻条、移动竖屏快讯；比较时长、声音与核实方式的变化。</summary>
+  </entry>
+  <entry>
+    <title>字幕技术演变：从影院字幕到自动字幕的 3 个阶段</title>
+    <link href="https://context.tvcn.org/article/history-subtitle-culture/"/>
+    <id>https://context.tvcn.org/article/history-subtitle-culture/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>梳理字幕 3 个阶段：影院手写字幕、电视隐藏字幕、网络自动字幕；比较制作成本、可读性和校对责任。</summary>
+  </entry>
+  <entry>
+    <title>标题与缩略图证据核查：3 步判断有没有夸大</title>
+    <link href="https://context.tvcn.org/article/literacy-headline-test/"/>
+    <id>https://context.tvcn.org/article/literacy-headline-test/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>看到“震惊”“必看”式标题和缩略图时，用 3 步核对画面来源、标题承诺和正文证据是否对得上。</summary>
+  </entry>
+  <entry>
+    <title>合成声音识别：3 个线索与 1 次求证</title>
+    <link href="https://context.tvcn.org/article/literacy-synthetic-voice/"/>
+    <id>https://context.tvcn.org/article/literacy-synthetic-voice/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>听到疑似 AI 合成声音时，从韵律、呼吸和语境 3 个线索判断，再通过回拨或原文出处做 1 次求证。</summary>
+  </entry>
+  <entry>
+    <title>10 天档案纪录片学习路径</title>
+    <link href="https://context.tvcn.org/article/path-archive-doc/"/>
+    <id>https://context.tvcn.org/article/path-archive-doc/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>用 10 天、1 台电脑和公开档案素材走完 3 分钟档案纪录片：选题、素材授权、解说稿、粗剪和交付 5 个阶段。</summary>
+  </entry>
+  <entry>
+    <title>7 天校园媒体项目合规路径</title>
+    <link href="https://context.tvcn.org/article/path-media-project/"/>
+    <id>https://context.tvcn.org/article/path-media-project/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>用 7 天走完校园媒体项目的 4 个合规关卡：选题核实、场地与肖像授权、音乐版权、发布前复核，每关交 1 份文件。</summary>
+  </entry>
+  <entry>
+    <title>发布前版权与授权自检表：12 项逐条过</title>
+    <link href="https://context.tvcn.org/article/tool-release-check/"/>
+    <id>https://context.tvcn.org/article/tool-release-check/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>把发布前要查的肖像、场地、音乐、字体、素材、字幕和 AI 标注拆成 12 项，逐条留证据再点发布。</summary>
+  </entry>
+  <entry>
+    <title>AI 内容标识：技术标识、平台披露与地区法律</title>
+    <link href="https://context.tvcn.org/article/ai-label-law/"/>
+    <id>https://context.tvcn.org/article/ai-label-law/</id>
+    <updated>2026-11-22T00:00:00Z</updated>
+    <summary>把文件里的技术标识、用户可见标识和平台发布声明分开核对；中国大陆与欧盟规则分别判断，不以一地规则替代全球合规。</summary>
+  </entry>
+</feed>
