@@ -28,6 +28,13 @@
     <summary>教学复合复盘：60 秒新闻短片如何在 90 分钟内完成 3 个信源交叉、2 次时间地点比对，并把未核实画面剪掉。</summary>
   </entry>
   <entry>
+    <title>社区口述史采集与归档复盘</title>
+    <link href="https://context.tvcn.org/article/case-oral-history-archive/"/>
+    <id>https://context.tvcn.org/article/case-oral-history-archive/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>17000 元、5 天、3 人，为社区 6 位老人录下 90 分钟口述史，交付带时间码的转录稿、授权书与可检索归档包，重点处理方言与隐私。</summary>
+  </entry>
+  <entry>
     <title>AI 生成镜头进广告：3 道标识与授权核对怎么留痕</title>
     <link href="https://context.tvcn.org/article/context-ai-label-workflow/"/>
     <id>https://context.tvcn.org/article/context-ai-label-workflow/</id>
@@ -208,12 +215,5 @@
     <id>https://context.tvcn.org/article/tool-release-check/</id>
     <updated>2026-11-28T00:00:00Z</updated>
     <summary>把发布前要查的肖像、场地、音乐、字体、素材、字幕和 AI 标注拆成 12 项，逐条留证据再点发布。</summary>
-  </entry>
-  <entry>
-    <title>AI 内容标识：技术标识、平台披露与地区法律</title>
-    <link href="https://context.tvcn.org/article/ai-label-law/"/>
-    <id>https://context.tvcn.org/article/ai-label-law/</id>
-    <updated>2026-11-22T00:00:00Z</updated>
-    <summary>把文件里的技术标识、用户可见标识和平台发布声明分开核对；中国大陆与欧盟规则分别判断，不以一地规则替代全球合规。</summary>
   </entry>
 </feed>
